@@ -1,10 +1,11 @@
 `Songs`
 | id  | int |
 | ------------- | ------------- | 
+|userId | int | 
 | artist_name  | varchar  | 
 | song_name| varchar | 
 | song_url | varchar | 
-|userId | int | 
+
 
 `userId` references `User` table
 
