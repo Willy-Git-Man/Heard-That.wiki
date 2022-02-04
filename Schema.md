@@ -3,8 +3,8 @@
 | ------------- | ------------- | 
 |userId | int | 
 | artist_name  | varchar  | 
-| song_name| varchar | 
-| song_url | varchar | 
+| songName| varchar | 
+| songUrl | varchar | 
 
 
 `userId` references `User` table
