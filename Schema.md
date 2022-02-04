@@ -2,7 +2,7 @@
 | id  | int |
 | ------------- | ------------- | 
 |userId | int | 
-| artist_name  | varchar  | 
+| artistName  | varchar  | 
 | songName| varchar | 
 | songUrl | varchar | 
 
