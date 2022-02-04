@@ -15,7 +15,9 @@
 `Users`
 | id  | int |
 | ------------- | ------------- |
-| username | email |
-| email | email |
-| hashedPassword | hashedPassword |
+| username | varchar |
+| email | varchar |
+| hashedPassword | varchar |
+| createdAt | Date |
+| updatedAt | Date |
 
