@@ -22,7 +22,7 @@
 | updatedAt | Date |
 
 
-`userId` references `User` table
+`userId` references `User` table |
 `albumId` references `Albums` table
 
 
