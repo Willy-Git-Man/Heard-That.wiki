@@ -4,8 +4,8 @@
 * A User can signup for an account and login with those credentials
 ## 3: Users can Create/Read/Update/Delete 'Songs'
 ## 4: Users can Create/Read/Delete/Update 'Albums'
-## 5: Users can search for Songs
-## 4: Users can play music and have it be persistent site wide in the audio player
+## 5: Users can search for Songs and Albums
+## 6: Users can play music and have it be persistent site wide in the audio player
 
 
 
